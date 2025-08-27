@@ -121,7 +121,7 @@ def main():
                 batch_apply_label_to_message(msg_ids, label_id, service)
                 batch_mark_as_read(msg_ids, service)
         else:
-            print("No label ID found for FNB")
+            print(f"No label ID found for {target_label}")
 
 
 if __name__ == '__main__':
